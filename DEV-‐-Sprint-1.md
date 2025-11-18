@@ -1,19 +1,19 @@
-## Relatório de Sprint: Sprint 1
+## Sprint Report: Sprint 1
 
-**Período da Sprint:**
+**Sprint Period:**
 
-  * **Início:** 08/09/2025
-  * **Fim:** 28/09/2025
+  * **Start:** 08/09/2025
+  * **End:** 28/09/2025
 
-**Visão Geral:**
-Esta sprint teve como foco a entrega da tela de Dashboards e processo de Anonimização de Dados do Banco.
+**Overview:**
+This sprint focused on delivering the Dashboards screen and the Database Data Anonymization process.
 
-### Artefatos e Documentação Detalhada
+### Artifacts and Detailed Documentation
 
-O detalhamento completo desta sprint foi centralizado para facilitar a consulta técnica. No link abaixo, você encontrará:
-* Relação das **Entregas**;
-* Critérios de qualidade (**DoD** e **DoR**);
-* Análise do **Burndown**;
-* Demais registros da sprint.
+The complete detailing of this sprint has been centralized to facilitate technical consultation. In the link below, you will find:
+* List of **Deliverables**;
+* Quality criteria (**DoD** and **DoR**);
+* **Burndown** analysis;
+* Other sprint records.
 
-🔗 **[Acesse o Documentação Completa da Sprint 1 aqui](https://github.com/manolito-fatec/pardal-2025/blob/main/doc/DoD%20and%20DoR%20documents/DoD_DoR_Sprint_1.pdf)**
+🔗 **[[Access the Complete Sprint 1 Documentation here](https://github.com/manolito-fatec/pardal-2025/blob/main/doc/DoD%20and%20DoR%20documents/DoD_DoR_Sprint_1.pdf)**
