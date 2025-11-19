@@ -27,7 +27,7 @@
 
 ## How to version using Flyway Desktop
 
-> Requirements: [[Download Flyway Desktop - Community](https://www.red-gate.com/products/flyway/community/download/)](https://www.red-gate.com/products/flyway/community/download/)
+> Requirements: [Download Flyway Desktop - Community](https://www.red-gate.com/products/flyway/community/download/)
 
 -----
 
@@ -233,4 +233,4 @@ git push origin main
 
 Flyway versioning ensures that all database changes are traceable, reversible (in controlled cases), and consistent across environments. Combined with PostgreSQL, this practice brings security and organization to the `dw_tasks` database lifecycle.
 
-For questions or issues, consult the [[official Flyway documentation](https://documentation.red-gate.com/fd)](https://documentation.red-gate.com/fd) or contact the team responsible for the project's data modeling.
+For questions or issues, consult the [official Flyway documentation](https://documentation.red-gate.com/fd) or contact the team responsible for the project's data modeling.
