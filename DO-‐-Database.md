@@ -121,8 +121,6 @@ git push origin main
 
 ## How to version using IntelliJ IDEA
 
-> Requirement: Clone the updated project from the GitHub repository: [[web-server-2025-1](https://github.com/manolito-fatec/web-server-2025-1.git)](https://github.com/manolito-fatec/web-server-2025-1.git)
-
 #### Create the version script
 
   * In the project pane, navigate to `src/main/resources/db/migration`
