@@ -2,8 +2,8 @@
 
 **Sprint Period:**
 
-* **Start:** 11/03/2025
-* **End:** 11/23/2025
+* **Start:** 03/11/2025
+* **End:** 23/11/2025
 
 **Overview:**
 This sprint focused on delivering the LGPD Center and enhancements to Insights and Export features.
